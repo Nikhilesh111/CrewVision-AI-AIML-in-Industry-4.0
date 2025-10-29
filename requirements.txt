@@ -1,0 +1,14 @@
+flask                    # Simple web framework for backend API
+opencv-python            # For image processing (drawing boxes)
+numpy                    # Used by OpenCV
+# ultralytics             # Replace with your specific YOLO library/package
+# crewai                  # The framework for orchestration
+# pydantic                # Often required by Crew AI
+
+# REMOVE the following from the original list:
+# gradio, pytesseract, PyPDF2, pdf2image, qrcode, google-generativeai, altair, scikit-learn
+# --- NEW DEPENDENCIES ---
+google-generativeai 
+python-dotenv
+Pillow # Used by Gemini SDK to open images
+google-genai
